@@ -57,7 +57,8 @@
     {
       "titulo": "Gatito Motorizado",
       "imagen": "assets/gamedev/03GatitoMotorizado/GatitoMotorizadoPREV.mp4",
-      "pagina": "proyectos/gamedev/03.html"
+      "pagina": "proyectos/gamedev/03.html",
+      "logotipo": "assets/gamedev/03GatitoMotorizado/LogoGatitoMot.png"
     },
     {
       "titulo": "How To Disappear",
@@ -77,7 +78,8 @@
     {
       "titulo": "Vaccinator",
       "imagen": "assets/gamedev/07Vaccinator/VaccinatorPREVIEW.mp4",
-      "pagina": "proyectos/gamedev/07.html"
+      "pagina": "proyectos/gamedev/07.html",
+      "logotipo": "assets/gamedev/07Vaccinator/logoVaccinator.png"
     },
     {
       "titulo": "Z1",
@@ -95,7 +97,7 @@
     {
       "titulo": "Modelado 3D",
       "etiqueta": "Modelado 3D",
-      "imagen": "assets/otros/2.gif",
+      "imagen": "assets/otros/2.png",
       "pagina": "proyectos/otros/02.html"
     },
     {
