@@ -125,7 +125,7 @@ async function mostrar(i) {
   if (!modal.hidden) cerrar();
   let html = cache[r.id];
   if (!html) {
-    try { const res = await fetch(`paginas/${r.id}.html`); if (!res.ok) throw 0; html = cache[r.id] = await res.text(); }
+    try { const res = await fetch(`paginas/${r.id}.html`, { cache: 'no-cache' }); if (!res.ok) throw 0; html = cache[r.id] = await res.text(); }
     catch (e) { html = '<section class="page"><p class="err">No se pudo cargar esta página. Abre el sitio con Live Server o desde GitHub Pages, no con doble clic.</p></section>'; }
   }
   if (actual !== i) return;                    // ya se cambió de pestaña mientras cargaba
